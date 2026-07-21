@@ -1,4 +1,4 @@
-# Polar H10 ECG 采集 GUI
+# ECG Recorder
 
 本项目是从综合采集工程中独立整理出的 Polar H10 原始 ECG Windows 桌面程序。成品位于 `dist/Polar_GUI.exe`，无需安装 Python 即可运行。
 
@@ -17,7 +17,7 @@
 ## 2. 项目文件结构讲解
 
 ```text
-polar_gui/
+ecg-recorder/
 ├─ GUI_script/polar/
 │  ├─ polar_reader.py        # BLE 扫描、连接、PMD ECG 数据流
 │  ├─ polar_gui.py           # Tkinter GUI、实时曲线与 CSV 记录
