@@ -1,0 +1,8 @@
+name: polar_h10_gui
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - polar-python==1.1.1
